@@ -956,6 +956,7 @@
   "portHopping": "Saut de port",
   "hopInterval": "Intervalle de saut",
   "congestionControl": "Contrôle de congestion",
+  "udpMode": "Mode UDP",
   "udpRelayMode": "Mode de relais UDP",
   "allowedIps": "IP autorisées",
   "remoteDnsResolve": "Résolution DNS distante",

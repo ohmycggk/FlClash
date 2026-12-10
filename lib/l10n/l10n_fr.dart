@@ -3289,6 +3289,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get congestionControl => 'Contrôle de congestion';
 
   @override
+  String get udpMode => 'Mode UDP';
+
+  @override
   String get udpRelayMode => 'Mode de relais UDP';
 
   @override

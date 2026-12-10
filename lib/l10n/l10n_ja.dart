@@ -3111,6 +3111,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get congestionControl => '輻輳制御';
 
   @override
+  String get udpMode => 'UDP モード';
+
+  @override
   String get udpRelayMode => 'UDP リレーモード';
 
   @override

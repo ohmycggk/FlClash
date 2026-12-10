@@ -513,6 +513,7 @@ extension CustomProxyExt on CustomProxy {
       ProxyField.net ||
       ProxyField.morph ||
       ProxyField.grade ||
+      ProxyField.udpMode ||
       ProxyField.pin => type == 'nowhere',
       ProxyField.privateKey || ProxyField.privateKeyPassphrase => type == 'ssh',
       ProxyField.preSharedKey || ProxyField.allowedIps => type == 'wireguard',
@@ -708,7 +709,7 @@ extension CustomProxyExt on CustomProxy {
         'none',
         'zero',
       ],
-      'nowhere' => const ['chacha', 'aes'],
+      'nowhere' => const ['aes', 'chacha'],
       _ => const [],
     },
     ProxyField.protocol => switch (type) {
@@ -737,7 +738,14 @@ extension CustomProxyExt on CustomProxy {
     },
     ProxyField.transport => const ['TCP', 'UDP'],
     ProxyField.net => const ['tcp', 'udp'],
-    ProxyField.grade => const ['full', 'core'],
+    ProxyField.grade => switch (type) {
+      'nowhere' => const ['core', 'full'],
+      _ => const [],
+    },
+    ProxyField.udpMode => switch (type) {
+      'nowhere' => const ['socket', 'target'],
+      _ => const [],
+    },
     ProxyField.network => switch (type) {
       'vmess' => const ['tcp', 'ws', 'http', 'h2', 'grpc', 'mekya', 'mkcp'],
       'vless' => const ['tcp', 'ws', 'http', 'h2', 'grpc', 'xhttp'],

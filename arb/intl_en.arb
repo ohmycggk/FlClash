@@ -1084,6 +1084,7 @@
   "portHopping": "Port hopping",
   "hopInterval": "Hop interval",
   "congestionControl": "Congestion control",
+  "udpMode": "UDP Mode",
   "udpRelayMode": "UDP relay mode",
   "allowedIps": "Allowed IPs",
   "remoteDnsResolve": "Remote DNS resolution",

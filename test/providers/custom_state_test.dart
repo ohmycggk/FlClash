@@ -1342,7 +1342,7 @@ void main() {
     expect(proxy.withType('ss'), same(proxy));
   });
 
-  test('nowhere offers Nowhere 3.5 transport, morph and TLS options', () {
+  test('nowhere offers Nowhere 3.6 transport, morph and TLS options', () {
     const proxy = CustomProxy(id: 0, definition: {'type': 'nowhere'});
 
     expect(proxy.fields, const [ProxyField.password]);
@@ -1353,6 +1353,7 @@ void main() {
         ProxyField.morph,
         ProxyField.grade,
         ProxyField.cipher,
+        ProxyField.udpMode,
         ProxyField.pin,
         ProxyField.sni,
         ProxyField.skipCertVerify,
@@ -1361,8 +1362,36 @@ void main() {
       ]),
     );
     expect(proxy.choicesOf(ProxyField.net), const ['tcp', 'udp']);
-    expect(proxy.choicesOf(ProxyField.grade), const ['full', 'core']);
-    expect(proxy.choicesOf(ProxyField.cipher), const ['chacha', 'aes']);
+    expect(proxy.choicesOf(ProxyField.grade), const ['core', 'full']);
+    expect(proxy.choicesOf(ProxyField.cipher), const ['aes', 'chacha']);
+    expect(proxy.choicesOf(ProxyField.udpMode), const ['socket', 'target']);
+  });
+
+  test('nowhere keeps an explicit 3.5.0 morph and udp-mode configuration', () {
+    const proxy = CustomProxy(
+      id: 0,
+      definition: {
+        'type': 'nowhere',
+        'grade': 'full',
+        'cipher': 'chacha',
+        'udp-mode': 'target',
+      },
+    );
+
+    expect(proxy.valueOf(ProxyField.grade), 'full');
+    expect(proxy.valueOf(ProxyField.cipher), 'chacha');
+    expect(proxy.valueOf(ProxyField.udpMode), 'target');
+    expect(proxy.withType('nowhere').definition, proxy.definition);
+  });
+
+  test('switching away from nowhere clears udp-mode', () {
+    const proxy = CustomProxy(
+      id: 0,
+      definition: {'type': 'nowhere', 'udp-mode': 'target'},
+    );
+
+    expect(proxy.withType('ss').valueOf(ProxyField.udpMode), isNull);
+    expect(proxy.withType('ss').definition.containsKey('udp-mode'), isFalse);
   });
 
   test('imported links take names no proxy holds yet', () {

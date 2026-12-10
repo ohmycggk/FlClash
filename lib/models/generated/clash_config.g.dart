@@ -143,6 +143,7 @@ const _$ProxyFieldEnumMap = {
   ProxyField.net: 'net',
   ProxyField.morph: 'morph',
   ProxyField.grade: 'grade',
+  ProxyField.udpMode: 'udpMode',
   ProxyField.up: 'up',
   ProxyField.down: 'down',
   ProxyField.network: 'network',

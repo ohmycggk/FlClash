@@ -530,6 +530,7 @@ func encodeNowhere(f proxyFields) string {
 	}
 	setIf(query, "grade", f.str("grade"))
 	setIf(query, "cipher", f.str("cipher"))
+	setIf(query, "udp", f.str("udp-mode"))
 	setIf(query, "sni", f.str("sni"))
 	setIf(query, "pin", f.str("pin"))
 	if f.flag("skip-cert-verify") {

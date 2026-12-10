@@ -3078,6 +3078,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get congestionControl => '拥塞控制';
 
   @override
+  String get udpMode => 'UDP 模式';
+
+  @override
   String get udpRelayMode => 'UDP 中继模式';
 
   @override

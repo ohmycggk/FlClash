@@ -956,6 +956,7 @@
   "portHopping": "Перескок портов",
   "hopInterval": "Интервал перескока",
   "congestionControl": "Управление перегрузкой",
+  "udpMode": "Режим UDP",
   "udpRelayMode": "Режим ретрансляции UDP",
   "allowedIps": "Разрешённые IP",
   "remoteDnsResolve": "Удалённое разрешение DNS",

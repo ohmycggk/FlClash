@@ -956,6 +956,7 @@
   "portHopping": "ポートホッピング",
   "hopInterval": "ホップ間隔",
   "congestionControl": "輻輳制御",
+  "udpMode": "UDP モード",
   "udpRelayMode": "UDP リレーモード",
   "allowedIps": "許可する IP",
   "remoteDnsResolve": "リモート DNS 解決",

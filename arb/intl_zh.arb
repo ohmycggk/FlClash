@@ -956,6 +956,7 @@
   "portHopping": "端口跳跃",
   "hopInterval": "跳跃间隔",
   "congestionControl": "拥塞控制",
+  "udpMode": "UDP 模式",
   "udpRelayMode": "UDP 中继模式",
   "allowedIps": "允许的 IP",
   "remoteDnsResolve": "远程 DNS 解析",

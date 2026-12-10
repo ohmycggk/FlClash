@@ -5850,6 +5850,12 @@ abstract class AppLocalizations {
   /// **'Congestion control'**
   String get congestionControl;
 
+  /// No description provided for @udpMode.
+  ///
+  /// In en, this message translates to:
+  /// **'UDP Mode'**
+  String get udpMode;
+
   /// No description provided for @udpRelayMode.
   ///
   /// In en, this message translates to:

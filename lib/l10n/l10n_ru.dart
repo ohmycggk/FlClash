@@ -3269,6 +3269,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get congestionControl => 'Управление перегрузкой';
 
   @override
+  String get udpMode => 'Режим UDP';
+
+  @override
   String get udpRelayMode => 'Режим ретрансляции UDP';
 
   @override

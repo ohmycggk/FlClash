@@ -956,6 +956,7 @@
   "portHopping": "포트 호핑",
   "hopInterval": "호핑 간격",
   "congestionControl": "혼잡 제어",
+  "udpMode": "UDP 모드",
   "udpRelayMode": "UDP 릴레이 모드",
   "allowedIps": "허용 IP",
   "remoteDnsResolve": "원격 DNS 확인",

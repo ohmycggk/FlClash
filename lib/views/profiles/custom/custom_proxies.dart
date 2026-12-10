@@ -31,6 +31,7 @@ extension on ProxyField {
     ProxyField.transport || ProxyField.net => l.transport,
     ProxyField.morph => 'Morph',
     ProxyField.grade => 'Morph Grade',
+    ProxyField.udpMode => l.udpMode,
     ProxyField.network => l.network,
     ProxyField.up => l.uploadBandwidth,
     ProxyField.down => l.downloadBandwidth,
@@ -121,6 +122,7 @@ extension on ProxyField {
     ProxyField.net ||
     ProxyField.morph ||
     ProxyField.grade ||
+    ProxyField.udpMode ||
     ProxyField.cipher ||
     ProxyField.network ||
     ProxyField.flow ||

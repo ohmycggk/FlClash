@@ -3167,6 +3167,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get congestionControl => '혼잡 제어';
 
   @override
+  String get udpMode => 'UDP 모드';
+
+  @override
   String get udpRelayMode => 'UDP 릴레이 모드';
 
   @override

@@ -716,6 +716,7 @@ enum ProxyField {
   net(['net'], ProxyFieldKind.choice),
   morph(['morph'], ProxyFieldKind.toggle),
   grade(['grade'], ProxyFieldKind.choice),
+  udpMode(['udp-mode'], ProxyFieldKind.choice),
   up(['up']),
   down(['down']),
   network(['network'], ProxyFieldKind.choice),
